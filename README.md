@@ -1,7 +1,9 @@
 
 # Simplified SPI Slave Implementation on low-cost FPGA board
 
-The project consist of a simplified SPI Slave implementation on low-cost Tang Primer 25K FPGA board. The implementation was previously simulated using ICARUS Verilog on WSL2 and the communication was subsequently tested using Luckfox Pico Max as SPI Master.
+The project consist of a simplified SPI Slave implementation on low-cost Tang Primer 25K FPGA board. The design was first simulated using ICARUS Verilog on WSL2 and then the communication was tested using Luckfox Pico Max as SPI Master. The designed SPI slave controller always returns the value 0x37 and doesn’t support FIFO.
+
+
 
 ## Hardware
 
