@@ -27,7 +27,7 @@ The project consist of a simplified SPI Slave implementation on low-cost Tang Pr
 > - from **any** state, `CS_n = 1` returns the FSM to `IDLE`;
 > - any signal not listed in a state is assumed to be `0`.
 
-## Communication testing result
+## Communication testing
 
 <img width="1004" height="753" alt="image" src="https://github.com/user-attachments/assets/f73c2997-212d-4cad-8008-0330be7deb62" />
 
