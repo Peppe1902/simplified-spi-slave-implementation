@@ -32,6 +32,14 @@ The project consist of a simplified SPI Slave implementation on low-cost Tang Pr
 > - from **any** state, `CS_n = 1` returns the FSM to `IDLE`;
 > - any signal not listed in a state is assumed to be `0`.
 
+
+# Setup 
+
+Create an empty project on Gowin IDE, selecting Tang Primer 25k as target FPGA board. 
+- Right-click on the project tree and select **New File -> Verilog File**. This will create a folder called `Verilog Files` where you can add the files from `src` directory
+- Right-click on the project tree and select **New File → Physical Constraints File**. Copy the contents of `Top_Module.cst` into the newly created file.
+- Right-click on the project tree and select **New File → Timing Constraints File**. Copy the contents of `Top_Module.sdc ` into the newly created file.
+
 ## Communication testing
 
 ### FPGA side
