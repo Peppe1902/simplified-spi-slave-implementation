@@ -21,7 +21,9 @@ The project consist of a simplified SPI Slave implementation on low-cost Tang Pr
 
 ## Controller FSM
 
-<img width="918" height="389" alt="image" src="https://github.com/user-attachments/assets/b5b04c2d-f538-452a-ba24-8f7d28c08c1a" />
+<img width="600" alt="SPI slave FSM" src="https://github.com/user-attachments/assets/c423682b-8c2b-4627-a513-78966bb6b598" />
+
+![SPI slave FSM](docs/fsm.png)
 
 > **Note:** for readability, two conventions are assumed and are not drawn in the diagram:
 > - from **any** state, `CS_n = 1` returns the FSM to `IDLE`;
