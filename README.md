@@ -3,8 +3,6 @@
 
 The project consist of a simplified SPI Slave implementation on low-cost Tang Primer 25K FPGA board. The design was first simulated using ICARUS Verilog on WSL2 and then the communication was tested using Luckfox Pico Max as SPI Master. The designed SPI slave controller always returns the value 0x37 and doesn’t support FIFO.
 
-
-
 ## Hardware
 
 - **FPGA board:** Sipeed Tang Primer 25K (Gowin GW5A-LV25MG121)
