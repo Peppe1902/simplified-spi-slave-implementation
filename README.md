@@ -1,5 +1,8 @@
 
 # Simplified SPI Slave Implementation on low-cost FPGA board
+
+The project consist of a simplified SPI Slave implementation on low-cost Tang Primer 25K FPGA board. The implementation was previously simulated using ICARUS Verilog on WSL2 and the communication was subsequently tested using Luckfox Pico Max as SPI Master.
+
 ## Hardware
 
 - **FPGA board:** Sipeed Tang Primer 25K (Gowin GW5A-LV25MG121)
@@ -11,10 +14,6 @@
 - **Synthesis & P&R:** Gowin EDA V1.9.11.03 Education (64-bit)
 - **Simulation:** Icarus Verilog
 - **Waveform viewer:** GTKWave
-
-### Sottosezione
-
-The project consist of a simplified SPI Slave implementation on low-cost Tang Primer 25K FPGA board. The implementation was previously simulated using ICARUS Verilog on WSL2 and the communication was subsequently tested using Luckfox Pico Max as SPI Master.
 
 
 
