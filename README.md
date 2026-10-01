@@ -4,8 +4,6 @@
 
 - **FPGA board:** Sipeed Tang Primer 25K (Gowin GW5A-LV25MG121)
 - **SPI master:** Luckfox Pico Max (Rockchip RV1106)
-- **Toolchain:** Gowin_V1.9.11.03 Education (64-bit)
-
 
 ## Tools & Technologies
 
