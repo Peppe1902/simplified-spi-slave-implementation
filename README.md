@@ -6,6 +6,14 @@
 - **SPI master:** Luckfox Pico Max (Rockchip RV1106)
 - **Toolchain:** Gowin_V1.9.11.03 Education (64-bit)
 
+
+## Tools & Technologies
+
+- **HDL:** Verilog
+- **Synthesis & P&R:** Gowin EDA V1.9.11.03 Education (64-bit)
+- **Simulation:** Icarus Verilog
+- **Waveform viewer:** GTKWave
+
 ### Sottosezione
 
 The project consist of a simplified SPI Slave implementation on low-cost Tang Primer 25K FPGA board. The implementation was previously simulated using ICARUS Verilog on WSL2 and the communication was subsequently tested using Luckfox Pico Max as SPI Master.
