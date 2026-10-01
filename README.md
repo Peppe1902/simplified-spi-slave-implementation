@@ -1,5 +1,5 @@
 
-# Titolo principale
+# Simplified SPI Slave Implementation on low-cost FPGA board
 ## Sezione
 ### Sottosezione
 
