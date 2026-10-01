@@ -38,6 +38,6 @@ The project consist of a simplified SPI Slave implementation on low-cost Tang Pr
 <img width="1004" height="753" alt="image" src="https://github.com/user-attachments/assets/f73c2997-212d-4cad-8008-0330be7deb62" />
 
 ### Luckfox Pico Max side
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/fb1e18fa-4bad-4c21-ba6c-862a0392bf5c" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fb1e18fa-4bad-4c21-ba6c-862a0392bf5c" />
 
 The eight leds of PMOD shows the value received from SPI master on Luckfox Pico Max board (`0xA5 = 1010_0101`)
