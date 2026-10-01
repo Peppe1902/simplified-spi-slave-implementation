@@ -19,7 +19,7 @@ The project consist of a simplified SPI Slave implementation on low-cost Tang Pr
 
 <img width="1004" height="713" alt="image" src="https://github.com/user-attachments/assets/c423682b-8c2b-4627-a513-78966bb6b598" />
 
-## FSM
+## Controller FSM
 
 <img width="918" height="389" alt="image" src="https://github.com/user-attachments/assets/b5b04c2d-f538-452a-ba24-8f7d28c08c1a" />
 
