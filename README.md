@@ -27,7 +27,7 @@ The fundamental blocks of the datapath are listed below:
 - **Register**: by the time the master has sent all the data bits, the slave will have stored them here. The complete data master will be available on this register.
 
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/c423682b-8c2b-4627-a513-78966bb6b598" />
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/a76d459e-ce48-4371-8a35-b3f32eae126d" />
 </p>
 
 ## Controller FSM
