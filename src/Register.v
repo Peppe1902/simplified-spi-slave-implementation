@@ -1,4 +1,3 @@
-//TO DO
 module Register #(parameter N = 8
     )(
     input clk,
