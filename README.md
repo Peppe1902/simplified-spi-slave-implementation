@@ -55,7 +55,7 @@ Create an empty project on Gowin IDE, selecting Tang Primer 25k as target FPGA b
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/31bdadf2-a1b0-4955-9db5-11fc2a912c03" />
 
 
-Open the **Process** tab and launch **Synthesize** and **Implementation** to generate bitstream. Then click on `Programmer` to load generated bitstream onto the board:
+Open the **Process** tab and launch **Synthesize** and **Implementation** to generate bitstream. Then click on **Programmer** to load generated bitstream onto the board:
 
 
 <img width="715" height="580" alt="image" src="https://github.com/user-attachments/assets/9e31c639-38a6-43e1-99c5-9882bb6cb1c4" />
