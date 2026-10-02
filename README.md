@@ -32,9 +32,16 @@ The fundamental blocks of the datapath are listed below:
 
 ## Controller FSM
 
+
 <p align="center">
   <img width="800" alt="SPI slave FSM" src="https://github.com/user-attachments/assets/80331c29-6729-41dc-89cc-baa6506eb1c3" />
 </p>
+
+
+The meaning of the FSM states are reported below:
+- `IDLE`  : The controller remains here until CS_n or RST is asserted.
+- 
+- 
 
 
 > **Note:** for readability, two conventions are assumed and are not drawn in the diagram:
