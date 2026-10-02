@@ -24,8 +24,8 @@ The design is implemented using an operational unit and a control unit:
 The fundamental blocks of the datapath are listed below: 
 - `SCLK`, `MOSI` and `CS_n` synchronizers : they are responsible for converting the asynchronous signals SCLK, MOSI and CS_n into signals synchronous to the FPGA clock (named `SCLK_sync`, `MOSI_sync` and `CS_n_sync`). 
 - Edge Detector : is responsible for detecting the two edges of SCLK_sync signal
-- RX Shift Register : 
-- TX Shift Register : 
+- **RX_Shift_Reg** — collects the incoming bits from `MOSI_sync`
+- **TX_Shift_Reg** — holds the byte to be sent back to the master.
 - Register : by the time the master has sent all the data bits, the slave will have stored them here. The complete data master will be available on this register.
 
 <p align="center">
