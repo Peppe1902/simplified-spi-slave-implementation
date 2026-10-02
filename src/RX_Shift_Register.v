@@ -1,4 +1,3 @@
-//TO DO
 module RX_Shift_Register(
     input clk,
     input rst,
