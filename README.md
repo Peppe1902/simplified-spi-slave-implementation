@@ -67,6 +67,9 @@ Open the **Process** tab and launch **Synthesize** and **Implementation** to gen
 The eight leds of PMOD shows the value received from SPI master on Luckfox Pico Max board (`0xA5 = 1010_0101`)
 
 ### Luckfox Pico Max side
+
+The `spidev` interface is used to allow Luckfox Pico Max, acting as a master, to send data to FPGA board. 
+
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fb1e18fa-4bad-4c21-ba6c-862a0392bf5c" />
 
 > [!IMPORTANT]
