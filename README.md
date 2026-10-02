@@ -51,6 +51,11 @@ Create an empty project on Gowin IDE, selecting Tang Primer 25k as target FPGA b
 - Right-click on the project tree and select **New File → Physical Constraints File**. Copy the contents of `Top_Module.cst` into the newly created file.
 - Right-click on the project tree and select **New File → Timing Constraints File**. Copy the contents of `Top_Module.sdc ` into the newly created file.
 
+<img width="1918" height="715" alt="image" src="https://github.com/user-attachments/assets/31bdadf2-a1b0-4955-9db5-11fc2a912c03" />
+
+Open the **Process** tab and launch **Synthesize** and **Implementation** to generate bitstream. Then click on `Programmer` to load generated bitstream onto the board.
+<img width="715" height="580" alt="image" src="https://github.com/user-attachments/assets/9e31c639-38a6-43e1-99c5-9882bb6cb1c4" />
+
 ## Communication testing
 
 ### FPGA side
