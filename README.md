@@ -19,7 +19,7 @@ The project consistìs of a simplified SPI Slave implementation on low-cost Tang
 
 The design is implemented using an operational unit and a control unit: 
 - the datapath operates synchronously on rising edge clock while the FSM operates on falling edge clock 
-- This separation allows the control unit to sample the flags on half cycle and issue updated commands on the next rising edge, without adding extra states to the FSM and using pre-calculated commands.
+- this separation allows the control unit to sample the flags on half cycle and issue updated commands on the next rising edge, without adding extra states to the FSM and using pre-calculated commands.
   
 The fundamental blocks of the datapath are listed below: 
 - `SCLK`, `MOSI` and `CS_n` synchronizers:  they are responsible for converting the asynchronous signals `SCLK`, `MOSI` and `CS_n` into signals synchronous to the FPGA clock (named `SCLK_sync`, `MOSI_sync` and `CS_n_sync`). 
