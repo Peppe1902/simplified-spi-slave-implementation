@@ -22,11 +22,11 @@ The design is implemented using an operational unit and a control unit:
 - This separation allows the control unit to sample the flags on half cycle and issue updated commands on the next rising edge, without adding extra states to the FSM and using pre-calculated commands.
   
 The fundamental blocks of the datapath are listed below: 
-- `SCLK`, `MOSI` and `CS_n` synchronizers : they are responsible for converting the asynchronous signals SCLK, MOSI and CS_n into signals synchronous to the FPGA clock (named `SCLK_sync`, `MOSI_sync` and `CS_n_sync`). 
+- `SCLK`, `MOSI` and `CS_n` synchronizers - they are responsible for converting the asynchronous signals SCLK, MOSI and CS_n into signals synchronous to the FPGA clock (named `SCLK_sync`, `MOSI_sync` and `CS_n_sync`). 
 - Edge Detector : is responsible for detecting the two edges of SCLK_sync signal
-- **RX_Shift_Reg** — collects the incoming bits from `MOSI_sync`. On each rising edge of `SCLK_sync` signal the control unit asserts `shift_rx_reg` which shifts the register and inserts the new bit into the LSB. Once all the bits has been shifted the `rx_capture_en` capture the complete byte into `REG`. 
-- **TX_Shift_Reg** — holds the byte to be sent back to the master.
-- Register : by the time the master has sent all the data bits, the slave will have stored them here. The complete data master will be available on this register.
+- **RX_Shift_Reg** — collects the incoming bits from `MOSI_sync`. On each rising edge of `SCLK_sync` signal the control unit asserts `shift_rx_reg` which shifts the register and inserts the new bit into the LSB. Once all the bits has been shifted, the `rx_capture_en` capture the complete byte into `REG`. 
+- **TX_Shift_Reg** — holds the byte to be sent back to the master. The constant `0x37` is loaded in parallel when `load_tx_reg` is asserted and after a fallig edge of `SCLK_sync` the control unit asserts `shift_tx_reg` which shifts the register and allows the next bit to appear on `MISO` from the MSB side.
+- **Register** - by the time the master has sent all the data bits, the slave will have stored them here. The complete data master will be available on this register.
 
 <p align="center">
   <img width="800" src="https://github.com/user-attachments/assets/c423682b-8c2b-4627-a513-78966bb6b598" />
