@@ -1,4 +1,3 @@
-//TO DO
 module Edge_Detector(
     input clk,  
     input rst,
