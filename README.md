@@ -69,6 +69,8 @@ The eight leds of PMOD shows the value received from SPI master on Luckfox Pico 
 ### Luckfox Pico Max side
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fb1e18fa-4bad-4c21-ba6c-862a0392bf5c" />
 
-The master clock frequency must be much lower than the FPGA clock frequency. In our experimental setup the  SPI SCLK  frequency is set to `1Mhz` while FPGA board operates at frequency of `50Mhz`. 
-
+> [!IMPORTANT]
+> The master clock frequency must be much lower than the FPGA clock frequency.
+> In this setup the SPI SCLK frequency is set to `1 MHz`, while the FPGA board
+> operates at `50 MHz`.
 
