@@ -39,15 +39,15 @@ The fundamental blocks of the datapath are listed below:
 
 
 The meaning of the FSM states are reported below:
-- `IDLE`  : The controller remains here until `CS_n` is asserted. `RST` signal (which is not shown in the image) brings the FSM here as well.
-- `LOAD_TX` : After `CS_n` becomes 0 the FSM goes into this state, where `load_tx_reg` is
+- `IDLE`: The controller remains here until `CS_n` is asserted. `RST` signal (which is not shown in the image) brings the FSM here as well.
+- `LOAD_TX`: After `CS_n` becomes 0 the FSM goes into this state, where `load_tx_reg` is
 asserted. This allows the constant `0x37` to be loaded into **TX_Shift_Reg**.
-- `WAIT_SCLK_EDGES` :  the FSM waits for the edge detector to assert `SCLK_rise` or `SCLK_fall`. 
-- `SHIFT_RX` : reached on a rising edge of SCLK. `shift_rx_reg` is asserted, so the bit on `MOSI_sync` is shifted into the LSB of `RX_Shift_Reg`.
-- `INCREMENT` : always follows `SHIFT_RX`. `en_cnt` is asserted to increment the 3-bit counter that tracks how many bits have been received.
-- `SHIFT_TX` — reached on a falling edge of SCLK. `shift_tx_reg` and `en_tx_reg` are asserted, shifting `TX_Shift_Reg` so that the next bit is presented on
+- `WAIT_SCLK_EDGES`:  the FSM waits for the edge detector to assert `SCLK_rise` or `SCLK_fall`. 
+- `SHIFT_RX`: reached on a rising edge of SCLK. `shift_rx_reg` is asserted, so the bit on `MOSI_sync` is shifted into the LSB of `RX_Shift_Reg`.
+- `INCREMENT`: always follows `SHIFT_RX`. `en_cnt` is asserted to increment the 3-bit counter that tracks how many bits have been received.
+- `SHIFT_TX`: reached on a falling edge of SCLK. `shift_tx_reg` and `en_tx_reg` are asserted, shifting `TX_Shift_Reg` so that the next bit is presented on
   `MISO` from the MSB side.
-- `CAPTURE_RX_REG` : the FSM enters this state when `byte_done` is asserted, i.e. after the eighth bit. `rx_capture_en` latches the complete byte into `REG` and `reset_cnt` clears the counter. The FSM then returns to `LOAD_TX`, ready for the next byte.
+- `CAPTURE_RX_REG`: the FSM enters this state when `byte_done` is asserted, i.e. after the eighth bit. `rx_capture_en` latches the complete byte into `REG` and `reset_cnt` clears the counter. The FSM then returns to `LOAD_TX`, ready for the next byte.
   
 
 > **Note:** for readability, two conventions are assumed and are not drawn in the diagram:
