@@ -17,6 +17,9 @@ The project consist of a simplified SPI Slave implementation on low-cost Tang Pr
 
 ## Design Scheme
 
+The design was implemented using an operational unit and a control unit: 
+-the former operates synchronously on rising edge clock while the latter operates on falling edge clock
+
 <p align="center">
   <img width="800" src="https://github.com/user-attachments/assets/c423682b-8c2b-4627-a513-78966bb6b598" />
 </p>
