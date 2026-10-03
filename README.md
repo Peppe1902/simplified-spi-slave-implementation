@@ -34,7 +34,7 @@ The fundamental blocks of the datapath are listed below:
 
 
 <p align="center">
-  <img width="800" alt="SPI slave FSM" src="https://github.com/user-attachments/assets/80331c29-6729-41dc-89cc-baa6506eb1c3" />
+   <img width="800" alt="image" src="https://github.com/user-attachments/assets/970a2738-e899-4de3-8d31-902417dbe960" />
 </p>
 
 
