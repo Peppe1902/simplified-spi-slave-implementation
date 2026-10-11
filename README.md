@@ -79,7 +79,7 @@ Open the **Process** tab and launch **Synthesize** and **Implementation** to gen
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/05e2ebae-8071-424a-88f0-6543f0f59b30" />
 
 Connect:
-- pin 18 (`GND`) to the corrisponding pin of FPGA board.
+- pin 18 (`GND`) to `GND` pin of FPGA board.
 - pin 16 (`SPI0_MISO_MO`) to `MISO` pin of FPGA board.
 - pin 15 (`SPI0_MOSI_MO`) to `MOSI` pin of FPGA board.
 - pin 14 (`SPI0_SCLK_M0`) to `SCLK` pin of FPGA board.
