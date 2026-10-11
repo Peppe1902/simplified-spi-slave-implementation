@@ -5,7 +5,7 @@ module Top_Module(
     input sclk,
     input mosi,
     output miso,
-    output [7:0] y //uscita locale all'FPGA
+    output [7:0] y //store the data received from the SPI master on the Luckfox Pico Max board
 );
 
 
@@ -34,26 +34,26 @@ wire load_tx_reg;
 wire ls;
 
 
-assign y = ~led;
+assign y = ~led; //PMOD LEDs are active-low
 
-//cosi ci riconduciamo al segnale ls=0 -> shift, ls=1 load
+//computation of ls signal : ls=0 -> shift, ls=1 load
 assign ls = load_tx_reg & ~(shift_tx_reg);
 
-Synchronizer synchronizer_sclk( //sono due Flip Flop in cascata alla fine
+Synchronizer synchronizer_sclk( 
     .clk(clk),
     .rst(rst),
     .I(sclk),
     .I_sync(sclk_sync)
 );
 
-Synchronizer synchronizer_mosi( //sono due Flip Flop in cascata alla fine
+Synchronizer synchronizer_mosi( 
     .clk(clk),
     .rst(rst),
     .I(mosi),
     .I_sync(mosi_sync)
 );
 
-Synchronizer synchronizer_cs( //sono due Flip Flop in cascata alla fine
+Synchronizer synchronizer_cs( 
     .clk(clk),
     .rst(rst),
     .I(CS),
@@ -85,8 +85,8 @@ TX_Shift_Register TX_Shift_Reg(
     .rst(rst),
     .ls(ls), //ls=1 -> load, ls=0 -> shift
     .en(en_tx_reg),
-    .data(8'h37),      // 0x37 = 55 decimale
-    .miso(miso) //output shift register parallelo seriale
+    .data(8'h37),      // 0x37 = 55 in decimal
+    .miso(miso) 
 );
 
 
@@ -100,7 +100,7 @@ Register  #(.N(8))
 );
 
 
-Counter counter( //contatore a 3 bit (MOD 8)
+Counter counter( 
     .clk(clk),
     .rst(rst),
     .clear(reset_cnt),
