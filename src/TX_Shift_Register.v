@@ -4,7 +4,7 @@ module TX_Shift_Register(
     input ls, //ls=1 -> load, ls=0 -> shift
     input en,
     input [7:0] data,
-    output miso    //output shift register parallelo seriale
+    output miso  //parallel-to-serial output shift register
 );
 
 
