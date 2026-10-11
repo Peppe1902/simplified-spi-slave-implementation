@@ -77,7 +77,9 @@ Open the **Process** tab and launch **Synthesize** and **Implementation** to gen
 
 ### FPGA side
 
-Connect 
+Connect:
+- pin 18 (GND) to
+- pin 16 (SPI0_MISO_MO), (SPI0_MOSI_MO), SPI0_CS0_M0
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/05e2ebae-8071-424a-88f0-6543f0f59b30" />
 
