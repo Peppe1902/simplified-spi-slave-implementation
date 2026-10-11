@@ -20,8 +20,8 @@ Flip_Flop_D FF_D(
 );
 
 
-assign in_rise = in & ~(Q_tmp); //AND tra il segnale in ingresso al FF e l'output della NOT applicato al segnale Q in uscita al FF_D
-assign in_fall = ~(in) & Q_tmp;//AND tra la not del segnale in ingresso al FF e il segnale Q in uscita al FF_D
+assign in_rise = in & ~(Q_tmp);  // AND between the input signal of FF_D and the NOT applied to the Q signal, the FF output
+assign in_fall = ~(in) & Q_tmp; // AND between the NOT applied to the FF input and the Q signal, the FF output
 
 
 endmodule
