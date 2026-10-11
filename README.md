@@ -79,7 +79,7 @@ Open the **Process** tab and launch **Synthesize** and **Implementation** to gen
 
 Connect 
 
-<img width="600" height="713" alt="image" src="https://github.com/user-attachments/assets/05e2ebae-8071-424a-88f0-6543f0f59b30" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/05e2ebae-8071-424a-88f0-6543f0f59b30" />
 
 <img width="1004" height="753" alt="image" src="https://github.com/user-attachments/assets/f73c2997-212d-4cad-8008-0330be7deb62" />
 
