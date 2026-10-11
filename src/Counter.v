@@ -1,4 +1,4 @@
-module Counter( //contatore a 3 bit (MOD 8)
+module Counter( //3-bit countet (MOD 8)
     input clk,
     input rst,
     input clear,
