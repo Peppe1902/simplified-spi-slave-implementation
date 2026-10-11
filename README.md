@@ -83,7 +83,7 @@ Connect:
 - pin 16 (SPI0_MISO_MO) to MOSI pin of FPGA board.
 - pin 15 (SPI0_MOSI_MO) to MISO pin of FPGA board.
 - pin 12 (SPI0_CS0_M0) to CS pin of FPGA board.
-- 
+  
 The `spidev` interface is used to allow Luckfox Pico Max, acting as a master, to send data to FPGA board. 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fb1e18fa-4bad-4c21-ba6c-862a0392bf5c" />
