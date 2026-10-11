@@ -74,21 +74,16 @@ Open the **Process** tab and launch **Synthesize** and **Implementation** to gen
 
 ## Communication testing
 
-
-### FPGA side
-
-Connect:
-- pin 18 (GND) to
-- pin 16 (SPI0_MISO_MO), (SPI0_MOSI_MO), SPI0_CS0_M0
+### Luckfox Pico Max side
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/05e2ebae-8071-424a-88f0-6543f0f59b30" />
 
-<img width="1004" height="753" alt="image" src="https://github.com/user-attachments/assets/f73c2997-212d-4cad-8008-0330be7deb62" />
-
-The eight leds of PMOD shows the value received from SPI master on Luckfox Pico Max board (`0xA5 = 1010_0101`)
-
-### Luckfox Pico Max side
-
+Connect:
+- pin 18 (GND) to the corrisponding pin of FPGA board.
+- pin 16 (SPI0_MISO_MO) to MOSI pin of FPGA board.
+- pin 15 (SPI0_MOSI_MO) to MISO pin of FPGA board.
+- pin 12 (SPI0_CS0_M0) to CS pin of FPGA board.
+- 
 The `spidev` interface is used to allow Luckfox Pico Max, acting as a master, to send data to FPGA board. 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fb1e18fa-4bad-4c21-ba6c-862a0392bf5c" />
@@ -97,4 +92,12 @@ The `spidev` interface is used to allow Luckfox Pico Max, acting as a master, to
 > The master clock frequency must be much lower than the FPGA clock frequency.
 > In this setup the SPI `SCLK` frequency is set to `1 MHz`, while the FPGA board
 > operates at `50 MHz`.
+
+
+### FPGA side
+
+<img width="1004" height="753" alt="image" src="https://github.com/user-attachments/assets/f73c2997-212d-4cad-8008-0330be7deb62" />
+
+The eight leds of PMOD shows the value received from SPI master on Luckfox Pico Max board (`0xA5 = 1010_0101`)
+
 
