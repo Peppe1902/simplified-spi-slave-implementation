@@ -68,7 +68,7 @@ Create an empty project on Gowin IDE, selecting Tang Primer 25k as target FPGA b
 
 Before generating the bitstream, open the configuration settings and select the following options:
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/40a00f2d-ed7a-49cb-b3fc-58a9152740d3" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/40a00f2d-ed7a-49cb-b3fc-58a9152740d3" />
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/00d297a9-1393-476e-a7ad-60a470c4dbec" />
 
