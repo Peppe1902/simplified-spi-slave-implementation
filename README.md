@@ -78,12 +78,27 @@ Open the **Process** tab and launch **Synthesize** and **Implementation** to gen
 
 ## Simulation
 
+Compile the Verilog source files using Icarus Verilog:
 
+```bash
+iverilog -o spi_tb tb_Top_Module_2.v Top_Module.v Controller.v Counter.v Edge_Detector.v Flip_Flop_D.v Register.v RX_Shift_Register.v TX_Shift_Register.v Synchronizer.v
+```
+
+Run the simulation:
+
+```bash
+vvp spi_tb
+```
+
+Open the waveform file with GTKWave to visualize the SPI signals:
+
+```bash
+gtkwave spi.vcd
+```
 
 <img width="1866" height="672" alt="image" src="https://github.com/user-attachments/assets/cfa93104-0af1-4072-ae90-3d5ac7681472" />
 
 <img width="1140" height="142" alt="image" src="https://github.com/user-attachments/assets/bc2f1089-145e-48be-865f-ff38af204500" />
-
 
 ## Communication testing
 
