@@ -99,10 +99,11 @@ gtkwave spi.vcd
 
 <img width="1866" height="672" alt="image" src="https://github.com/user-attachments/assets/cfa93104-0af1-4072-ae90-3d5ac7681472" />
 
+- `rx_master[7:0]` is the byte the master received from the slave  (`0x37`).
+- `y[7:0]` is the byte the master sent to the slave (`0xA5`).
+  
 <img width="1140" height="142" alt="image" src="https://github.com/user-attachments/assets/bc2f1089-145e-48be-865f-ff38af204500" />
 
-- `rx_master[7:0]` is the byte the master received from the slave  (`0x37`).
-- `y[7:0]` is the byte the master sent to the slave (`0xA5`). 
 
 ## Communication testing
 
