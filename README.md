@@ -1,4 +1,4 @@
-
+<img width="1140" height="142" alt="image" src="https://github.com/user-attachments/assets/dde02179-50fe-4b3b-b8a3-cd6c2aeccd29" />
 # Simplified SPI Slave Implementation on low-cost FPGA board
 
 The project consists of a **simplified SPI Slave implementation** on low-cost Tang Primer 25K FPGA board. The communication was tested using Luckfox Pico Max as SPI Master. The designed SPI slave controller always returns the value `0x37` and doesn’t support FIFO. The controller implements **SPI mode 0** where `MOSI` is sampled on the rising edge of `SCLK`, while `MISO` is updated on the falling edge.
@@ -75,6 +75,15 @@ Before generating the bitstream, open the configuration settings and select the 
 Open the **Process** tab and launch **Synthesize** and **Implementation** to generate bitstream. Then click on **Programmer** to load generated bitstream onto the board:
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/9e31c639-38a6-43e1-99c5-9882bb6cb1c4" />
+
+
+## Simulation
+
+
+
+<img width="1866" height="672" alt="image" src="https://github.com/user-attachments/assets/cfa93104-0af1-4072-ae90-3d5ac7681472" />
+
+<img width="1140" height="142" alt="image" src="https://github.com/user-attachments/assets/bc2f1089-145e-48be-865f-ff38af204500" />
 
 
 ## Communication testing
