@@ -119,6 +119,8 @@ Connect:
 - pin 12 (`SPI0_CS0_M0`) to `CS` pin of FPGA board.
   
 The `spidev` interface is used to allow Luckfox Pico Max, acting as a master, to send data to FPGA board. 
+> [!NOTE]
+> SPI communication is full-duplex. The `spidev.xfer2()` function transmits and receives data simultaneously, modifying the input list in-place with the received data. Therefore, a copy of the TX buffer must be passed to preserve the original data.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fb1e18fa-4bad-4c21-ba6c-862a0392bf5c" />
 
